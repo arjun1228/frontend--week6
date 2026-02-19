@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body {
+    background-color:white;
+}
+
+nav {
+    font-size: 2rem;
+    display: flex;
+    padding-left: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: white;
+    height: 70px;
+    color: red;
+    flex-direction: column;
+    margin-left: 60px;
+}
+
+
+.hero {
+    background: red;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 60px;
+    height: 550px;
+}
+
+.hero-text {
+    max-width: 600px;
+    margin-left: 100px;
+}
+
+.hero h2 {
+    font-size:48px;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+.hero img{
+    width:220px;
+    margin-right: 300px;
+}
+
+
+
+
+.parent {
+    display: flex;
+    width: 100%;
+}
+.child{
+    background:#5a0000;
+    color:white;
+    border-right:5px solid red;
+    height:423px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+    flex: 1; 
+}
+
+.child:last-child {
+    border-right: none;
+}
+
+.child h4{
+    margin-bottom:15px;
+    font-size:40px;
+    font-weight:500;
+}
+
+.child p{
+    font-size:20px;
+    line-height:1.6;
+    color:gray;
+    padding: 50px;
+}
+
+
+@media screen and (max-widht:1200px) {
+    .hero img {
+        margin-right: 100px;
+    }
+}
+
+@media screen and (max-width:992px) {
+    nav {
+        padding-left: 20px;
+        margin-left: 0;
+    }
+
+    .hero-text {
+        margin-left: 20px;
+    }
+
+    .hero img {
+        margin-right: 20px;
+    }
+}
+
+@media screen and (max-width:750px) {
+    .parent {
+        flex-wrap: wrap;
+    }
+
+    .child {
+        flex: 1 1 100%;
+        border-right: none;
+        border-bottom: 5px solid red;
+    }
+
+    .child:last-child{
+        border-bottom: none;
+    }
+    .hero {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    
+}

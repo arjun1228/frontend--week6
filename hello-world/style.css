@@ -1,0 +1,64 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1 {
+    font-size: 4rem;
+    margin-left: 100px;
+    padding: 0;
+}
+
+.pp {
+    margin-left: 100px;
+}
+.bt {
+    border-radius: 10px;
+    font-size: 1rem;
+    background-color: lightskyblue;
+    padding: 20px;
+    margin-left: 100px;
+}
+
+.heading {
+    display:flex;
+    flex-direction: row;
+    align-items:center;
+    margin: 100px;
+}
+button {
+    border-radius: 2px;
+    font-size: 1rem;
+    background-color: gray;
+    padding: 20px;
+}
+.heading section {
+    margin: 10px;
+    padding: 10px;
+}
+
+footer {
+    margin-top: 10px;
+    margin-left: 100px;
+}
+
+.cl {
+    padding: 30px;
+    background-color: rgb(223, 216, 216);
+}
+.heading button{
+    border-radius: 10px;
+}
+
+
+@media screen and (max-width:700px) {
+    /* stacked view */
+    .heading {
+        flex-wrap: wrap;
+        flex: 0 0 45%
+    }
+    
+}
